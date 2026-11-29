@@ -78,4 +78,3 @@ test_*.py
 
 # Documentation temporary files (keeping main docs)
 # Remove specific generated docs if not needed
-config.bat
